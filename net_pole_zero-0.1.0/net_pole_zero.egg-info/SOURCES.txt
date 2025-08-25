@@ -1,0 +1,10 @@
+LICENSE
+README.md
+setup.cfg
+setup.py
+net_pole_zero/__init__.py
+net_pole_zero.egg-info/PKG-INFO
+net_pole_zero.egg-info/SOURCES.txt
+net_pole_zero.egg-info/dependency_links.txt
+net_pole_zero.egg-info/requires.txt
+net_pole_zero.egg-info/top_level.txt
